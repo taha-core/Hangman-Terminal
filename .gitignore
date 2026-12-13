@@ -1,0 +1,11 @@
+# Game history is created when you play, so it is not part of the source.
+results.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor and tool folders
+.vscode/
+.idea/
+.github/modernize/
